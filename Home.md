@@ -23,6 +23,7 @@ Alternative:
 Pereferie:
  - MEMS Mic: https://www.sparkfun.com/products/9868
  - Speaker: http://www.alibaba.com/product-detail/16-9-3-0-mm-mobile_60356942058.html?spm=a2700.7724857.29.349.kT5KNm
+ - Uplink Noise Suppression & Downlink SNR Enhancement Analog Audio Subsystem http://www.ti.com/product/LM49155
  - LiPo Akku: 
  - LiPo Charger: No management: https://www.sparkfun.com/products/10217 https://www.sparkfun.com/products/11231 Ladeanzeige übermitteln?
  - USB Micro (Laden + Programmieren)
