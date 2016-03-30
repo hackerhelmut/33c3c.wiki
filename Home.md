@@ -26,7 +26,7 @@ Alternative:
  - Jamboree Breakout: https://www.sparkfun.com/products/11924
 
 Pereferie:
- - MEMS Mic: https://www.sparkfun.com/products/9868
+ - MEMS Mic: https://www.sparkfun.com/products/9868 , Digital: http://www.invensense.com/products/digital/inmp521/
  - Speaker: http://www.alibaba.com/product-detail/16-9-3-0-mm-mobile_60356942058.html?spm=a2700.7724857.29.349.kT5KNm
  - Uplink Noise Suppression & Downlink SNR Enhancement Analog Audio Subsystem http://www.ti.com/product/LM49155
  - LiPo Akku: 
