@@ -1,9 +1,9 @@
 # Welcome to the 33c3c
 
-* [[Design|design]]
-* [[Software Android|software]]
-* [[Hardware|hardware]]
-* [[Easter Eggs|easereggs]]
+* [[Design]]
+* [[Software Android]]
+* [[Hardware]]
+* [[Easter Eggs]]
 
 ## Hardware
 
