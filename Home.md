@@ -1,5 +1,10 @@
 # Welcome to the 33c3c
 
+* [[Design|design]]
+* [[Software Android|software]]
+* [[Hardware|hardware]]
+* [[Easter Eggs|easereggs]]
+
 ## Hardware
 
 Size:
